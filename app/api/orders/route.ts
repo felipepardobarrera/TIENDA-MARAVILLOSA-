@@ -1,0 +1,2 @@
+import { NextResponse } from "next/server";
+export async function POST(request:Request){try{const body=await request.json();if(!body.customer?.email||!Array.isArray(body.items)||!body.items.length)return NextResponse.json({error:"Faltan datos obligatorios"},{status:400});return NextResponse.json({id:`SI-${Date.now().toString().slice(-6)}`,status:"pending"},{status:201})}catch{return NextResponse.json({error:"Solicitud inválida"},{status:400})}}

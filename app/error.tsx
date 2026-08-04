@@ -1,0 +1,1 @@
+"use client";export default function ErrorPage({reset}:{reset:()=>void}){return <section className="section"><div className="container empty"><h1 className="display">Algo no salió como esperábamos</h1><p>Tu información está segura. Intenta nuevamente en un momento.</p><button className="btn btn-primary" onClick={reset}>Intentar de nuevo</button></div></section>}

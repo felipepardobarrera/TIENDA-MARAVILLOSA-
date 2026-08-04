@@ -1,0 +1,1 @@
+import { Suspense } from "react";import type { Metadata } from "next";import { Confirmation } from "@/components/confirmation";export const metadata:Metadata={title:"Pedido confirmado",robots:{index:false,follow:false}};export default function Page(){return <Suspense fallback={<p>Cargando confirmación…</p>}><Confirmation/></Suspense>}

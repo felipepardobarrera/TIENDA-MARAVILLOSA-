@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <section className="section"><div className="container empty"><span>404</span><h1 className="display">Aquí no hay ningún secreto.</h1><p>La página que buscas no existe o cambió de lugar.</p><Link className="btn btn-primary" href="/">Volver al inicio</Link></div></section>}
